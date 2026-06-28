@@ -1,0 +1,1714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Mistake Analysis Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        h2 {
+            color: #ghjfjnvv;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: inline-block;
+            width: 180px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 300px;
+            padding: 8px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Physics Mistake Analysis Form</h2>
+
+<div class="form-group">
+    <label>Name:</label>
+    <input type="text" name="name" placeholder="Enter your name">
+</div>
+
+<div class="form-group">
+    <label>Centre:</label>
+    <input type="text" name="centre" placeholder="Enter centre name">
+</div>
+
+<div class="form-group">
+    <label>Stream:</label>
+    <select name="stream">
+        <option value="">--Select Stream--</option>
+        <option value="JEE">JEE</option>
+        <option value="NEET">NEET</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label>Correct Attempt:</label>
+    <input type="number" name="correct_attempt">
+</div>
+
+<div class="form-group">
+    <label>Incorrect Attempt:</label>
+    <input type="number" name="incorrect_attempt">
+</div>
+
+<div class="form-group">
+    <label>Unattempted:</label>
+    <input type="number" name="unattempted">
+</div>
+
+<hr>
+
+<h3>Question-wise Analysis</h3>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+
+<div class="form-group">
+    <label for="question">Question No.:</label>
+    <select id="question" name="question">
+        <option value="">--Select--</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+        <option value="21">21</option>
+        <option value="22">22</option>
+        <option value="23">23</option>
+        <option value="24">24</option>
+        <option value="25">25</option>
+    </select>
+
+    &nbsp;&nbsp;
+
+    <label for="topic">Subtopic:</label>
+    <select id="topic" name="topic">
+        <option value="">--Select--</option>
+        <option value="charge">Charge</option>
+        <option value="coulombs_law">Coulomb's Law</option>
+        <option value="electric_field">Electric Field</option>
+        <option value="electric_lines_of_force">Electric Lines of Force</option>
+        <option value="electric_dipole">Electric Dipole</option>
+        <option value="electric_flux">Electric Flux</option>
+        <option value="gauss_law">Gauss's Law</option>
+        <option value="electrostatic_pressure">Electrostatic Pressure</option>
+        <option value="electric_potential">Electric Potential & Potential Difference</option>
+        <option value="equipotential_surface">Equipotential Surface</option>
+        <option value="electric_potential_energy">Electric Potential Energy</option>
+        <option value="shell_problem">Shell Problem</option>
+        <option value="conductor_in_electrostatics">Conductor in Electrostatics</option>
+        <option value="dielectrics_polarization">Dielectrics & Polarization</option>
+    </select>
+
+&nbsp;&nbsp;
+
+    <label for="mistake_type">Mistake Type:</label>
+    <select id="mistake_type" name="mistake type">
+        <option value="">--Select--</option>
+        <option value="conceptual_mistake">Conceptual Mistake</option>
+        <option value="calculational_mistake">Calculational Mistake</option>
+        <option value="error_in_marking_option">Error in Marking Option</option>
+        <option value="error_due_to_time_constraint">Error due to time constraint</option>
+        <option value="silly_mistake">Silly Mistake</option>
+        </select>
+</div>
+<form action="https://script.google.com/a/macros/pathfinder.edu.in/s/AKfycbzghDFy52P7WlVGG9nElcD7JxMzYtZalcGjvlgW5Sx8tNC6NeJxNNzIn6hX8u2y9ZejUA/exec" method="post">
+
+    <!-- All your input fields go here -->
+
+    <div class="form-group">
+        <button type="submit">Submit</button>
+    </div>
+
+</form>
+
+
+</body>
+</html>
